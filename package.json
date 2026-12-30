@@ -1,6 +1,7 @@
 {
-  "name": "noche-zombi-3d",
+  "name": "apex-carreras-3d",
   "version": "1.0.0",
+  "private": true,
   "scripts": {
     "build": "echo Build complete"
   },
